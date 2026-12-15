@@ -1,0 +1,82 @@
+# Stabilizer presenter script: full tour (about 5 minutes).
+# Starts bare (stabilizer-demo -w): the command line is full screen, loads the title and the
+# notice from /data/stabilizer; the notice shows once and fades away. Then the QNX system,
+# the incidents, and one incident scenario per machine: each start is typed on the full-screen
+# command line and the views switch to that machine by themselves.
+# Played by: stabilizer-term -r tour.txt   (scripts/qnx-gui.sh video)
+# Each command is typed into the QNX shell and sent to stabilizer-demo over QNX message passing.
+# Narration cues: [INTRO] [NOTICE] [SYSTEM] [INCIDENTS] [AIRCRAFT] [TRAIN] [CAR] [DRONE] [SPACE] [CLOSE]
+#pause 1
+cat /proc/boot/build.date
+#pause 1
+ls -C /proc/boot | head -6
+#pause 2
+whoami
+#pause 0.5
+id
+#pause 0.5
+hostname
+#pause 0.5
+uname -a
+#pause 1
+ls -l /data/stabilizer
+#pause 1.5
+cat /data/stabilizer/title.txt
+#pause 1
+stabilizer title
+#pause 3
+stabilizer notice 15
+#pause 16
+stabilizer show
+#pause 1
+stabilizer boot
+#pause 7
+stabilizer monitor
+#pause 3
+stabilizer load
+#pause 2
+stabilizer arch
+#pause 3
+stabilizer zoom machine
+#pause 4
+stabilizer zoom off
+#pause 0.5
+ldd /tmp/stabilizer-decision
+#pause 3
+stabilizer list
+#pause 2
+stabilizer incidents
+#pause 5
+stabilizer incidents drone
+#pause 6
+stabilizer zoom terminal
+#pause 1
+stabilizer start aircraft
+#pause 6
+stabilizer confirm aircraft
+#pause 16
+stabilizer zoom terminal
+#pause 1
+stabilizer start train
+#pause 26
+stabilizer zoom terminal
+#pause 1
+stabilizer start car
+#pause 6
+stabilizer confirm car
+#pause 16
+stabilizer zoom terminal
+#pause 1
+stabilizer start drone
+#pause 26
+stabilizer zoom terminal
+#pause 1
+stabilizer start space
+#pause 26
+stabilizer start all without
+#pause 8
+stabilizer compare
+#pause 5
+stabilizer zoom explanation
+#pause 6
+stabilizer zoom off

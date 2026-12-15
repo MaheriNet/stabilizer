@@ -1,0 +1,14 @@
+# DISCLAIMER
+## and copyright
+QNX OS 8.0 and QNX SDP 8.0 are (c) BlackBerry Limited.
+QNX is a division of BlackBerry Limited. QNX, BlackBerry
+and related marks are trademarks of BlackBerry Limited,
+used here only to identify the platform.
+
++Stabilizer is an independent project by Kourosh Maheri,
++not affiliated with, sponsored or endorsed by BlackBerry.
++Built with QNX SDP 8.0 under licence from BlackBerry.
+
+!Stabilizer design and code (c) 2026 Kourosh Maheri.
+~Incident facts: public reports, (c) their owners.
+~Demo data is simulated - not a certified safety product.

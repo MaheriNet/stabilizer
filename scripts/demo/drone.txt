@@ -1,0 +1,14 @@
+# Stabilizer presenter script: drone (Hong Kong drone show, 2018) - same fault WITHOUT then WITH Stabilizer (about 70 seconds).
+# Played by: stabilizer-term -r drone.txt   (scripts/qnx-gui.sh video drone)
+#pause 1
+stabilizer filter drone
+#pause 1.5
+stabilizer start drone without
+#pause 27
+stabilizer start drone
+#pause 9
+stabilizer status drone
+#pause 15
+stabilizer compare drone
+#pause 6
+stabilizer global

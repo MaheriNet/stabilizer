@@ -1,0 +1,43 @@
+# Stabilizer presenter script: raw take for the 3-minute submission video (about 3 minutes real time).
+# Played by: stabilizer-term -r video3min.txt   (scripts/qnx-gui.sh video video3min)
+# Story order: proof it is QNX -> train WITHOUT vs WITH (hook) -> microkernel placement ->
+# aircraft with operator confirm -> all five at once -> live load -> incidents.
+# Timeline per scenario: fault at T+5.0, decision window T+13.2-15.0, stabilized at T+18.6, end T+26.
+# The editor reorders segments; every segment starts on a clean pause so it can be cut.
+#pause 1
+stabilizer reset all
+#pause 0.5
+stabilizer load
+#pause 2.5
+stabilizer filter train
+#pause 1
+stabilizer start train without
+#pause 21
+stabilizer start train
+#pause 4
+stabilizer confirm train
+#pause 14
+stabilizer compare train
+#pause 5
+stabilizer arch
+#pause 6
+stabilizer filter aircraft
+#pause 1
+stabilizer start aircraft
+#pause 4
+stabilizer confirm aircraft
+#pause 0.5
+stabilizer zoom stabilizer
+#pause 13
+stabilizer zoom off
+#pause 1
+stabilizer start all
+#pause 21
+stabilizer compare
+#pause 4
+stabilizer monitor
+#pause 5
+stabilizer incidents
+#pause 6
+stabilizer global
+#pause 2

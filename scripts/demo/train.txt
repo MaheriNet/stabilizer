@@ -1,0 +1,14 @@
+# Stabilizer presenter script: train (Santiago de Compostela, 2013) - same fault WITHOUT then WITH Stabilizer (about 70 seconds).
+# Played by: stabilizer-term -r train.txt   (scripts/qnx-gui.sh video train)
+#pause 1
+stabilizer filter train
+#pause 1.5
+stabilizer start train without
+#pause 27
+stabilizer start train
+#pause 9
+stabilizer status train
+#pause 15
+stabilizer compare train
+#pause 6
+stabilizer global

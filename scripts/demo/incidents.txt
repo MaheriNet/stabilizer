@@ -1,0 +1,12 @@
+# Stabilizer presenter script: real incidents analyzed (about 40 seconds).
+# Played by: stabilizer-term -r incidents.txt   (scripts/qnx-gui.sh video incidents)
+#pause 1
+stabilizer incidents
+#pause 5
+stabilizer incidents aircraft
+#pause 5
+stabilizer incidents train
+#pause 5
+stabilizer incidents drone
+#pause 7
+stabilizer global

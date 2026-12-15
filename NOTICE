@@ -1,0 +1,28 @@
+Stabilizer
+Copyright (c) 2026 Kourosh Maheri
+
+Stabilizer is an independent project by Kourosh Maheri. It is not affiliated with,
+sponsored by, or endorsed by BlackBerry Limited or QNX.
+
+QNX OS 8.0 and the QNX Software Development Platform (SDP) 8.0 are copyright
+BlackBerry Limited. QNX is a division of BlackBerry Limited. QNX, BlackBerry and
+related names and marks are trademarks or registered trademarks of BlackBerry
+Limited, used here only to identify the platform. The QNX SDP is not included in
+this repository; it is licensed separately by BlackBerry. Stabilizer was built with
+QNX SDP 8.0 under licence from BlackBerry.
+
+Other names (vehicle, aircraft, railway and space programmes, companies and
+investigation bodies) belong to their respective owners. Incident facts in
+docs/INCIDENTS.md come from public reports, which remain copyright of their owners.
+
+The scenario data in the demo is simulated. Stabilizer is not a certified safety
+product and must not be used to operate real vehicles, aircraft, trains or spacecraft.
+
+The source code in this repository is licensed under the MIT License (see LICENSE).
+Deeper levels (scheduling, IPC, latency budgets, drivers, partitions, additional
+scenarios, training data and more) are proprietary, copyright Kourosh Maheri, and
+are not part of this repository. They are available upon cooperation with QNX
+(or with selected stakeholders) under agreement / NDA.
+
+Icons and diagrams in the demo are original drawings; no third-party logos are used.
+The terminal font is the public-domain X11 misc-fixed 9x15 font.
